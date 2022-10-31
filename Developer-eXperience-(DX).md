@@ -1,11 +1,3 @@
-De techstack die gebruikt wordt bij de applicatie is een mix van een zelfbedachte stack met een vleugje level30wizards.
-
-De stack bestaat uit:
-- [Next.js 12](https://nextjs.org/) - Frontend 
-- [Hygraph CMS](https://hygraph.com/) - Backend / CMS
-- [Chakra UI](https://chakra-ui.com/) - Component library
-- [Zustand](https://github.com/pmndrs/zustand) - State management
-
 ## NextJS
 We hebben gekozen voor NextJS omdat je met dit framework makkelijk en snel doormiddel van React een applicatie kan bouwen. NextJS komt met veel ingebouwde handige functions zoals
 - File based routing
