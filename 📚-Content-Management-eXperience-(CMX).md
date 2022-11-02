@@ -1,1 +1,3 @@
-.
+Het CMS wat gebruikt wordt voor deze applicatie is Hypgraph. Hypgraph is van zichzelf al best gebruikersvriendelijk. Het maakt gebruik van schema's en components die wij als developers al hebben defineerd. Zo hoeft de eindgebruiker (docent van fdnd) alleen maar content te schrijven doormiddel van de rich text editor in Hypgraph. 
+
+Gelukkig zijn de docenten van fdnd redelijk tech savvy, hierdoor zouden ze met gemak om kunnen gaan met Hypgraph.
