@@ -23,3 +23,6 @@ Daarnaast kan je met chakra zelf thema variabelen aanmaken waardoor je snel styl
 Omdat de applicatie ook een goeie state manager nodig heeft hebben we gebruik gemaakt van Zustand. Dit is in tegenstelling to redux een veel simpelere oplossing doordat de syntax makkelijk is. Daarnaast is Zustand ook een stuk kleiner in bundle size.
 
 
+## Typescript
+Ons project maakt gebruikt van Typescript. Hierdoor hebben wij automatic code completion met types. De types van de CMS content word gegenereerd op basis van de GraphQL queries die wij schrijven. Dit is heel fijn want dit voorkomt errors met types en automatisch code completion.
+
